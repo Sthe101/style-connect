@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(grep -n '^`;' StyleConnect.jsx)",
+      "PowerShell(Copy-Item *)",
+      "PowerShell(Set-Content *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:5173/\" -UseBasicParsing -TimeoutSec 5; \"STATUS=$\\($r.StatusCode\\); LEN=$\\($r.Content.Length\\)\" } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(Start-Sleep -Seconds 5; try { $r = Invoke-WebRequest -Uri \"http://localhost:5173/\" -UseBasicParsing -TimeoutSec 5; \"STATUS=$\\($r.StatusCode\\); LEN=$\\($r.Content.Length\\)\" } catch { \"ERR: $\\($_.Exception.Message\\)\" })",
+      "PowerShell(try { $r = Invoke-WebRequest -Uri \"http://localhost:5173/src/App.jsx\" -UseBasicParsing -TimeoutSec 15; \"STATUS=$\\($r.StatusCode\\); LEN=$\\($r.Content.Length\\)\" } catch { \"ERR: $\\($_.Exception.Message\\); RESP_BODY=$\\($_.ErrorDetails.Message\\)\" })",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(git add *)"
+    ]
+  }
+}
